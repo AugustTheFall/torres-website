@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Session | LTxJol Studios</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container header-box">
+      <a href="index.html" class="logo">LTxJol <span>Studios</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="spaces.html">Spaces &amp; Gear</a></li>
+          <li><a href="services.html">Services &amp; Rates</a></li>
+          <li><a href="portfolio.html">Portfolio / Sound</a></li>
+          <li><a href="booking.html" class="active">Book a Session</a></li>
+          <li><a href="contact.html">Contact &amp; Location</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section>
+      <div class="container">
+        <p class="subtitle">Online Reservation Portal</p>
+        <h1>Book a Studio Session</h1>
+        <p class="tagline">Select your room, date, and session block below to lock in your studio time.</p>
+        <div class="card">
+          <form action="#" method="post">
+            <label for="client-name">Full Name / Artist Name</label>
+            <input type="text" id="client-name" name="client-name" placeholder="e.g., John Doe" required>
+            <label for="client-email">Email Address</label>
+            <input type="email" id="client-email" name="client-email" placeholder="artist@example.com" required>
+            <label for="room-select">Select Room / Space</label>
+            <select id="room-select" name="room-select">
+              <option value="studio-a">Studio A (Control Room A &amp; Live Room)</option>
+              <option value="studio-b">Studio B (Vocal &amp; Podcast Suite)</option>
+              <option value="full-lounge">Creative Lounge (Private Event / Listening Session)</option>
+            </select>
+            <label for="session-date">Preferred Date</label>
+            <input type="date" id="session-date" name="session-date" required>
+            <label for="session-block">Session Block Duration</label>
+            <select id="session-block" name="session-block">
+              <option value="2-hours">2-Hour Express Block</option>
+              <option value="4-hours">4-Hour Half-Day Block</option>
+              <option value="8-hours">8-Hour Full-Day Lockout</option>
+            </select>
+            <label for="notes">Session Notes &amp; Engineer Add-Ons</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your project, mic requests, or mixing add-ons..."></textarea>
+            <button type="submit" class="btn">Submit Reservation Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
